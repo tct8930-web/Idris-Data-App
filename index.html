@@ -980,6 +980,7 @@
         }
 
 
+
         /* =========================
            SERVICES
         ========================= */
@@ -991,12 +992,12 @@
             grid-template-columns:
                 repeat(3, 1fr);
 
-            gap: 10px;
+            gap: 12px;
         }
 
         .service-card {
 
-            min-height: 105px;
+            min-height: 110px;
 
             display: flex;
 
@@ -1006,21 +1007,26 @@
 
             justify-content: center;
 
-            gap: 9px;
+            gap: 10px;
 
-            padding: 13px 7px;
+            padding: 14px 8px;
 
-            background: #ffffff;
+            background:
+                linear-gradient(
+                    145deg,
+                    #123b2d,
+                    #0a251d
+                );
 
             border:
                 1px solid
-                var(--border);
+                #285b43;
 
-            border-radius: 18px;
+            border-radius: 20px;
 
             box-shadow:
-                0 7px 22px
-                rgba(4,56,46,.035);
+                0 10px 25px
+                rgba(0,0,0,.22);
 
             transition:
                 transform .18s ease;
@@ -1029,38 +1035,40 @@
         .service-card:hover {
 
             transform:
-                translateY(-2px);
+                translateY(-3px);
         }
 
         .service-icon {
 
-            width: 43px;
-            height: 43px;
+            width: 45px;
+            height: 45px;
 
             display: flex;
 
             align-items: center;
             justify-content: center;
 
-            background: var(--green-soft);
+            background:
+                rgba(57,230,154,.13);
 
-            color: var(--green-dark);
+            color: #39e69a;
 
-            border-radius: 14px;
+            border-radius: 15px;
 
-            font-size: 19px;
+            font-size: 20px;
         }
 
         .service-card span {
 
-            color: #52655e;
+            color: #f2fff8;
 
-            font-size: 11px;
+            font-size: 12px;
 
             font-weight: 750;
 
             text-align: center;
         }
+
 
 
         /* =========================
